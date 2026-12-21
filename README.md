@@ -1,4 +1,4 @@
-# scRNAseq-system-immunology-demo-学2026105159
+# scRNAseq-system-immunology-demo-2026105159
 
 ## Project overview
 
